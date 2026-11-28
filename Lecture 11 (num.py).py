@@ -34,6 +34,8 @@ c = np.array([
     [['s','t','u'],['v','w','x'],['y','z','a']]
 ])
 
+print('c -->', c.ndim)
+
 first_name =c[1,1,0] +c[2,0,2] + c[0,2,1] + c[0,0,0]+ c[1,1,0] + c[1,1,0] + c[0,0,0] + c[0,1,0]
 last_name = c[2,0,2] + c[1,1,0] + c[0,0,0] + c[0,2,2] + c[1,2,2]
 print (f"{first_name} {last_name}")
