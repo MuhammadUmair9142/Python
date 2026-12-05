@@ -1,11 +1,11 @@
 import numpy as np 
 
-array=np.array([
-    [1,2,3,4,5],
-    [6,5,4,3,2],
-    [2,4,6,7,8],
-    [9,1,4,2,3]
-    ])
+# array=np.array([
+#     [1,2,3,4,5],
+#     [6,5,4,3,2],
+#     [2,4,6,7,8],
+#     [9,1,4,2,3]
+#     ])
 
 # print 2nd step:
 # print(array[1:4:2])
@@ -47,4 +47,15 @@ array=np.array([
 import matplotlib.pyplot as plt
 
 time = np.linspace(0,1,500)
-print(time)
+# print(time)
+signal = np.sin(2*np.pi*5*time)
+# print(signal)
+
+signal[225] += 0.5
+plt.plot(time,signal)
+plt.show()
+
+difference = np.diff(signal)
+abnormal = np.where(difference > 0.5)
+print(f"Abnormal Spike: {abnormal}")
+
